@@ -24,9 +24,11 @@
   <div class="container">
     <div class="card">
       <h1>Privacy Policy</h1>
-      <p class="subtitle">AHSA Student Browser Monitoring Extensions &middot; Effective April 14, 2026</p>
+      <p class="subtitle">AHSA Student Browser Monitoring Extensions &middot; Effective April 20, 2026</p>
+
       <h2>1. Overview</h2>
       <p>This privacy policy applies to the <strong>AHSA Student Browser Monitor</strong> and <strong>AHSA Staff Monitor Dashboard</strong> Chrome extensions, operated by American High School Academy ("AHSA," "we," "us"). These extensions are deployed exclusively on school-managed devices within the AHSA Google Workspace domain.</p>
+
       <h2>2. Data Collected by the Student Extension</h2>
       <p>The Student Browser Monitor extension collects the following data from school-managed Chromebooks:</p>
       <ul>
@@ -36,8 +38,10 @@
         <li><strong>Screenshots:</strong> Only when explicitly requested by authorized school staff and only if enabled by IT policy</li>
       </ul>
       <p>The Student extension does <strong>not</strong> collect passwords, form input data, keystrokes, browsing activity on personal devices, or any data outside of the school-managed Chrome browser session.</p>
+
       <h2>3. Data Collected by the Staff Extension</h2>
       <p>The Staff Monitor Dashboard extension collects only the staff member's Google Workspace email address for authentication. It does not collect browsing activity, page content, or any student data directly — it retrieves student monitoring data from the school's server via authenticated API calls.</p>
+
       <h2>4. How Data Is Used</h2>
       <p>All collected data is used exclusively for:</p>
       <ul>
@@ -47,6 +51,7 @@
         <li>Generating reports on student browsing patterns for educational oversight</li>
         <li>Responding to safety concerns as required by school policy</li>
       </ul>
+
       <h2>5. Data Storage and Security</h2>
       <ul>
         <li>All data is transmitted over encrypted HTTPS connections to AHSA's monitoring server.</li>
@@ -55,13 +60,25 @@
         <li>Teachers can only view data for students in their assigned classes.</li>
         <li>Data is retained in accordance with AHSA's data retention policy.</li>
       </ul>
+
       <h2>6. Data Sharing</h2>
       <p>We do <strong>not</strong> sell, trade, or transfer student browsing data to any third parties. Data is accessible only to authorized AHSA staff (teachers, principals, and IT administrators) through the secured monitoring dashboard. Data may be disclosed if required by law or to protect student safety.</p>
-      <h2>7. COPPA and FERPA Compliance</h2>
-      <p>AHSA operates these extensions in compliance with the Children's Online Privacy Protection Act (COPPA) and the Family Educational Rights and Privacy Act (FERPA). Browsing activity data collected by the extension is treated as an educational record. Parents and guardians are notified of the monitoring program and may contact the school to review their student's collected data.</p>
-      <h2>8. User Control</h2>
+
+      <h2>7. Chrome Extension Permissions</h2>
+      <p>The extensions request only permissions required for school monitoring and safety workflows on managed devices:</p>
+      <ul>
+        <li><strong>activeTab:</strong> Used after explicit staff interaction to evaluate policy status on the currently active tab.</li>
+        <li><strong>declarativeNetRequest:</strong> Used to apply school-managed allow/block rules for acceptable-use and safety enforcement.</li>
+        <li><strong>tabs:</strong> Used to read tab metadata (such as URL, title, and state) needed for classroom oversight and policy enforcement.</li>
+      </ul>
+
+      <h2>8. COPPA and FERPA-Aligned Practices</h2>
+      <p>AHSA operates these extensions in support of Children's Online Privacy Protection Act (COPPA) obligations and FERPA-aligned handling of student records. Browsing activity data is treated as an education record, access is limited to authorized school personnel with a legitimate educational interest, and parent or guardian inquiries are handled through school processes and applicable law.</p>
+
+      <h2>9. User Control</h2>
       <p>The Student Browser Monitor is managed by the school's IT department and is force-installed on school-managed Chromebooks via Google Workspace enterprise policy. Students cannot disable or uninstall the extension on managed devices. Monitoring is active only on school-managed devices — personal devices are not affected. The Staff extension can be removed by staff members if set to "allow install" policy.</p>
-      <h2>9. Data Stored Locally</h2>
+
+      <h2>10. Data Stored Locally</h2>
       <p>The extensions store the following data locally on the device using Chrome's storage API:</p>
       <ul>
         <li>Extension configuration (API endpoint, tenant identifier)</li>
@@ -69,13 +86,20 @@
         <li>Temporary telemetry queue (events pending upload)</li>
       </ul>
       <p>No personally identifiable student data is persisted locally beyond the current browsing session.</p>
-      <h2>10. Changes to This Policy</h2>
+
+      <h2>11. Changes to This Policy</h2>
       <p>We may update this privacy policy from time to time. Changes will be posted at this URL with an updated effective date. Continued use of the managed extensions after changes constitutes acceptance of the updated policy.</p>
-      <h2>11. Contact</h2>
+
+      <h2>12. Contact</h2>
       <p>If you have questions about this privacy policy or the data practices of these extensions, please contact:</p>
-      <p>American High School Academy<br>Email: <a href="mailto:it@ahsa.edu">it@ahsa.edu</a></p>
+      <p>
+        American High School Academy<br>
+        Email: <a href="mailto:it@ahsa.edu">it@ahsa.edu</a>
+      </p>
     </div>
-    <footer><p>&copy; 2026 American High School Academy. All rights reserved.</p></footer>
+    <footer>
+      <p>&copy; 2026 American High School Academy. All rights reserved.</p>
+    </footer>
   </div>
 </body>
 </html>
